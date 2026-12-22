@@ -110,4 +110,4 @@ Ask the user which of these they want.
 - EVE Online: `brew install --cask eve-online`
 - Slack: `brew install --cask slack`
 - Terraform as an app: open <https://teammirae.com/terraform> in Chrome, sign in, and install it the same way as YouTube Music.
-- PIN-less OTP on the YubiKey: the user sets this up in Yubico Authenticator with the key plugged in. Never reset the key or overwrite a slot that is in use.
+- PIN-less OTP: make Yubico Authenticator show the TOTP codes as soon as the YubiKey is plugged in. The user plugs in the key, opens Accounts, enters the key's OATH password and ticks **Remember password** before unlocking. To check, unplug the key and plug it back in: the codes should appear with no prompt. If it never asks for a password, there is nothing to do.
